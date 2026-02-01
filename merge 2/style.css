@@ -1,0 +1,92 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+ body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(11, 15, 26, 0.8), rgba(11, 15, 26, 0.8)),
+    url("SL-121021-47240-19.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+
+.heading1stpage{
+   
+    color: red;
+text-align: center;
+font-size: 70px;
+/* background-color: yellow; */
+ 
+padding: 30px;
+}
+
+.lowercontainer{
+    /* background-color: red; */
+    height: 100vh;
+     
+}
+
+.choosebutton{
+    font-family:'Times New Roman', Times, serif;
+    padding: 15px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #FFFFFF;
+
+     background: rgba(89, 99, 128, 0.8);
+      box-shadow: 5px 5px 15px 5px #3a3939;
+     border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.choosebutton:hover{
+    background: linear-gradient(135deg,#00C2FF,#4DA8FF);
+    text-decoration: underline;
+}
+
+.question{
+    position: relative;
+    left: 20%;
+    top: 20%;
+    color: #B0B7C3;}
+
+    .question:hover{
+        text-decoration: underline;
+    }
+
+
+.buttons{
+    display: flex;
+  gap: 80px;
+  position: relative;
+  top: 38%;
+  left: 30%;}
+   
+
+#comparisonbtn{
+    position: relative;
+    top :345px;
+    left: 585px;
+    padding: 20px 30px;
+    border-radius: 13px;
+     background: rgba(96, 155, 152, 0.8);
+     border: 1px solid rgba(255, 255, 255, 0.15);
+     color: white;
+     cursor: pointer;
+      box-shadow: 5px 5px 15px 5px #555454;
+}
+
+#comparisonbtn:hover{
+    text-decoration: underline;
+     background: linear-gradient(135deg,#00C2FF,#4DA8FF);
+    
+
+}
+.secondheading{
+    text-align: center;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="completeparts.css">
+</head>
+
+<body>
+    <h1 class="pehlah1" style=" margin: 0px;  color: rgb(203, 119, 119); font-size: 100px; text-align: center;">
+        Comparisons</h1>
+    <div class="smoothandrawapy">
+        <h1>Smoothed APY Comparison (All Chains):- </h1>
+        <canvas id="sandr"></canvas>
+    </div>
+
+    <div class="rawapy">
+        <h1>Raw APY Comparison (All Chains):- </h1>
+        <canvas id="rawapy"></canvas> <!-- ADD THIS -->
+    </div>
+
+    <div class="effectedapy">
+        <h1>Effective APY Comparison (All Chains):- </h1>
+        <canvas id="eapy"></canvas>
+    </div>
+
+    <div class="trioapy"></div>
+
+
+    <div class="barcharts">
+
+        <h2>Asset APY Distribution by Chain:- </h2>
+        <div class="allassetsbox">
+            <div class="assetcomppart"><canvas id="eth"></canvas></div>
+            <div class="assetcomppart"><canvas id="arb"></canvas></div>
+            <div class="assetcomppart"><canvas id="opt"></canvas></div>
+            <div class="assetcomppart"><canvas id="poly"></canvas></div>
+        </div>
+    </div>
+
+
+
+
+    <!-- <div class="tvlcomparison " style="height:350px;">
+        <h2>TVL Comparison Across Chains:- </h2>
+        <canvas id="tvlapy">
+
+        </canvas>
+    </div> -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="comparison.js"></script>
+
+
+</body>
+
+</html>
